@@ -1,0 +1,7 @@
+llama-index==0.10.58
+llama-index-readers-file
+llama-index-readers-web
+pandas
+pypdf
+beautifulsoup4
+python-dotenv
